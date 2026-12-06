@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 395" role="img" aria-labelledby="title description">
+  <title id="title">Stop &amp; Go circuit wiring</title>
+  <desc id="description">Uno D10, D11 and D13 each go through a 330 ohm resistor to the red, yellow and green LED respectively. D7 drives the piezo through a resistor. D4 goes to the normally open pushbutton. All five components return to one shared rail connected to Uno ground.</desc>
+  <defs>
+    <path id="resistor" d="M0 0h19l5-8 9 16 9-16 9 16 9-16 9 16 5-8h19" fill="none" stroke="#34445a" stroke-width="2.5" stroke-linejoin="round"/>
+  </defs>
+  <rect x="1" y="1" width="758" height="393" rx="18" fill="#f5f8fc" stroke="#d9e3ed"/>
+  <g font-family="system-ui, sans-serif" fill="#17283c">
+    <text x="32" y="42" font-size="24" font-weight="700">Wiring at a glance</text>
+    <text x="238" y="78" text-anchor="middle" font-size="15" font-weight="650">330 Ω each</text>
+    <text x="399" y="78" text-anchor="middle" font-size="15" font-weight="650">Breadboard components</text>
+    <text x="686" y="78" text-anchor="middle" font-size="15" font-weight="650" fill="#135c9e">Blue − rail</text>
+
+    <rect x="32" y="94" width="119" height="270" rx="10" fill="#e1edf7" stroke="#adc4da"/>
+    <text x="48" y="121" font-size="15" font-weight="750">UNO</text>
+    <g font-size="16" font-family="ui-monospace, monospace" text-anchor="end">
+      <text x="135" y="147">D10</text>
+      <text x="135" y="187">D11</text>
+      <text x="135" y="227">D13</text>
+      <text x="135" y="267">D7</text>
+      <text x="135" y="307">D4</text>
+      <text x="135" y="347">GND</text>
+    </g>
+
+    <g stroke="#34445a" stroke-width="2.5" fill="none">
+      <path d="M151 142h40m93 0h49m137 0h216 M151 182h40m93 0h49m137 0h216 M151 222h40m93 0h49m137 0h216 M151 262h40m93 0h49m137 0h216 M151 302h182m137 0h216"/>
+    </g>
+    <use href="#resistor" x="191" y="142"/>
+    <use href="#resistor" x="191" y="182"/>
+    <use href="#resistor" x="191" y="222"/>
+    <use href="#resistor" x="191" y="262"/>
+
+    <g font-size="15" text-anchor="middle" font-weight="650">
+      <rect x="333" y="128" width="137" height="28" rx="7" fill="#fadede" stroke="#c84242"/>
+      <text x="402" y="147">Red LED</text>
+      <rect x="333" y="168" width="137" height="28" rx="7" fill="#fff1bc" stroke="#ae8314"/>
+      <text x="402" y="187">Yellow LED</text>
+      <rect x="333" y="208" width="137" height="28" rx="7" fill="#d9f2e5" stroke="#288457"/>
+      <text x="402" y="227">Green LED</text>
+      <rect x="333" y="248" width="137" height="28" rx="7" fill="#e9e3fa" stroke="#7f6cab"/>
+      <text x="402" y="267">Passive piezo</text>
+      <rect x="333" y="288" width="137" height="28" rx="7" fill="#e5edf5" stroke="#8299af"/>
+      <text x="402" y="307">Pushbutton</text>
+    </g>
+    <g font-size="14" font-weight="700" text-anchor="middle">
+      <text x="318" y="136">+</text><text x="485" y="136">−</text>
+      <text x="318" y="176">+</text><text x="485" y="176">−</text>
+      <text x="318" y="216">+</text><text x="485" y="216">−</text>
+      <text x="318" y="256">+</text><text x="485" y="256">−</text>
+    </g>
+    <path d="M151 342h535V94" fill="none" stroke="#216bb1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#216bb1">
+      <circle cx="686" cy="142" r="4.5"/><circle cx="686" cy="182" r="4.5"/>
+      <circle cx="686" cy="222" r="4.5"/><circle cx="686" cy="262" r="4.5"/>
+      <circle cx="686" cy="302" r="4.5"/>
+    </g>
+    <text x="420" y="369" text-anchor="middle" font-size="13" fill="#135c9e">Bridge the two blue sections if the ground rail is split.</text>
+  </g>
+</svg>

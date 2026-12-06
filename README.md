@@ -1,6 +1,6 @@
 # Stop & Go!
 
-Build a solderless Arduino traffic light and play a round of Red Light, Green Light. Tap to change colors yourself, or let the Arduino surprise you with short, random rounds. You can play with the breadboard on a table or fit it into the optional 3D-printed case.
+**Stop & Go! is a Red Light, Green Light game for kids and a solderless first project for Arduino beginners.** Build it together, then let kids take turns running the light while the others walk on green, get ready to stop on yellow, and freeze on red. Switch to automatic mode so everyone can play. Use the breadboard as-is or fit it into the optional 3D-printed case.
 
 ## What you need
 
